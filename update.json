@@ -2,7 +2,7 @@
   "name": "WooCommerce POS",
   "slug": "wc-custom-pos",
   "version": "57.63",
-  "download_url": "https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPO_NAME/releases/download/v57.63/wc-custom-pos-plugin-v57.63.zip",
-  "details_url": "https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPO_NAME/releases",
+  "download_url": "https://github.com/stv27572/pos/releases/download/v57.63/wc-custom-pos-plugin-v57.63.zip",
+  "details_url": "https://github.com/stv27572/pos/releases",
   "requires_php": "7.4"
 }
